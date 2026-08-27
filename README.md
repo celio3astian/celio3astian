@@ -7,42 +7,38 @@
 
 ## 🚀 Sobre mim
 
-Sou formado em **Análise e Desenvolvimento de Sistemas** pela UNINTER e atualmente, estou cursando duas pós-graduações: **Cloud & DevOps** e **Engenharia de Software para Dispositivos Móveis**.
+Sou formado em **Análise e Desenvolvimento de Sistemas** pela UNINTER e concluí duas pós-graduações: **Cloud & DevOps** e **Engenharia de Software para Dispositivos Móveis**.
 
 Atuo desde **2022** como Auxiliar de Informática, com experiência em suporte técnico a usuários, manutenção de equipamentos, configuração de sistemas, documentação e melhorias em processos internos de TI.
 
 Paralelamente, desenvolvo projetos práticos em **HTML/CSS/JS**, **PHP**, **MySQL** e **Python**, todos disponíveis aqui no GitHub.
-  
+
 Meu objetivo é continuar evoluindo tecnicamente e aplicar meus conhecimentos no desenvolvimento de soluções eficientes, automações e melhorias em projetos de tecnologia.
 
 ---
 
-## 🚀 Linguagens e Tecnologias
+## 💻 Linguagens e Tecnologias
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,php,mysql,py,git,github,vscode,windows,linux)](https://skillicons.dev)
-
----
-
-## 🛠️ Tecnologias que utilizo
-
-### **Frontend**
-- 🌐 HTML  
-- 🎨 CSS  
-- ⚡ JavaScript  
-
-### **Backend**
-- 🐘 PHP  
-- 🐍 Python  
-
-### **Banco de Dados**
-- 🗄️ MySQL  
-- 🧩 SQL Server  
-
-### **Ferramentas & Dev**
-- 🧰 Git & GitHub  
-- 📝 VS Code  
-- 🖥️ Windows & Linux  
-- 🔧 Suporte Técnico  
+<table align="center">
+  <tr>
+    <td width="280" valign="top">
+        <h3>🌐 Frontend</h3>
+        <img src="https://skillicons.dev/icons?i=html,css,js"/>
+    </td>
+    <td width="280" valign="top">
+        <h3>⚙️ Backend</h3>
+        <img src="https://skillicons.dev/icons?i=php,py,nodejs,ts&perline=3"/>
+    </td>
+    <td width="280" valign="top">            
+        <h3>🗄️ Banco de Dados</h3>
+        <img src="https://skillicons.dev/icons?i=mysql"/>
+    </td>
+    <td width="280" valign="top">
+        <h3>🛠️ Ferramentas & Dev</h3>
+        <img src="https://skillicons.dev/icons?i=git,github,vscode,windows,linux&perline=3"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
